@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hola, soy Renato Mattioli 👋
 
-<!--
-**renatomattiolilusetti/renatomattiolilusetti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de Economía en la Universidad de Buenos Aires.
 
-Here are some ideas to get you started:
+Todo lo que publico acá es exploratorio: análisis de temas que me interesan,
+que surgen de preguntas que me voy haciendo y que intento responder con datos.
+No son trabajos cerrados ni definitivos, sino una forma de aprender, probar
+herramientas y ver qué cuentan los datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Proyectos
+- **Envejecimiento poblacional**: análisis demográfico en R (trabajo grupal, FCE-UBA).
+
+---
+
+## Hi, I'm Renato Mattioli👋
+
+I'm an Economics student at the University of Buenos Aires.
+
+Everything I publish here is exploratory: analyses of topics I'm interested in,
+driven by questions I ask myself and try to answer with data. These aren't
+finished or definitive works, but a way to learn, try out tools and see what
+the data have to say.
+
+### Projects
+- **Population aging**: demographic analysis in R (group project, FCE-UBA).
